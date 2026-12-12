@@ -1,0 +1,45 @@
+slug,name,category,trust_score,drawdown_type,daily_loss_pct,max_loss_pct,profit_split_max,first_payout_days,cheapest_fee_usd,fee_100k_usd,promo_code,promo_discount_pct,canonical_url
+ftmo,FTMO,CFD,9.01,STATIC,5,10,90,14,169,580,PROP10,10,https://www.propfirmdex.com/firms/ftmo/
+the5ers,The5ers,CFD,9.03,STATIC,5,10,100,14,39,495,DEX5,5,https://www.propfirmdex.com/firms/the5ers/
+fundednext,FundedNext,HYBRID,9.13,STATIC,5,10,95,5,32,549,NEXT10,10,https://www.propfirmdex.com/firms/fundednext/
+fundingpips,FundingPips,CFD,9.17,STATIC,5,10,100,5,29,399,PIPS10,10,https://www.propfirmdex.com/firms/fundingpips/
+alpha-capital-group,Alpha Capital Group,CFD,8.88,STATIC,5,10,80,14,50,497,ALPHA15,15,https://www.propfirmdex.com/firms/alpha-capital-group/
+e8-markets,E8 Markets,HYBRID,8.95,STATIC,4,8,100,8,45,520,E8DEX,10,https://www.propfirmdex.com/firms/e8-markets/
+fxify,FXIFY,HYBRID,9.39,STATIC,5,10,90,1,39,499,FXIFY15,15,https://www.propfirmdex.com/firms/fxify/
+blueberry-funded,Blueberry Funded,CFD,9.27,STATIC,5,10,90,14,32,499,BLUE15,15,https://www.propfirmdex.com/firms/blueberry-funded/
+ic-funded,IC Funded,CFD,9.2,STATIC,5,10,80,14,49,488,ICF10,10,https://www.propfirmdex.com/firms/ic-funded/
+maven-trading,Maven Trading,CFD,9.05,STATIC,4,8,80,10,15,399,MAVEN8,8,https://www.propfirmdex.com/firms/maven-trading/
+brightfunded,BrightFunded,CFD,9.04,STATIC,5,10,100,7,55,495,BRIGHT15,15,https://www.propfirmdex.com/firms/brightfunded/
+goat-funded-trader,Goat Funded Trader,CFD,8.94,STATIC,5,10,100,14,25,448,GOAT20,20,https://www.propfirmdex.com/firms/goat-funded-trader/
+instant-funding,Instant Funding,CFD,8.83,TRAILING_EOD,3,10,90,14,49,529,IF15,15,https://www.propfirmdex.com/firms/instant-funding/
+lark-funding,Lark Funding,CFD,8.82,TRAILING_EOD,4,8,90,14,45,510,LARK10,10,https://www.propfirmdex.com/firms/lark-funding/
+aquafunded,AquaFunded,HYBRID,9.13,STATIC,5,8,95,7,38,459,AQUA20,20,https://www.propfirmdex.com/firms/aquafunded/
+city-traders-imperium,City Traders Imperium,CFD,9.1,STATIC,5,10,100,7,39,499,CTI10,10,https://www.propfirmdex.com/firms/city-traders-imperium/
+funded-trading-plus,Funded Trading Plus,CFD,9.05,STATIC,5,10,100,3,119,499,FTP10,10,https://www.propfirmdex.com/firms/funded-trading-plus/
+thinkcapital,ThinkCapital,CFD,9.22,STATIC,5,10,90,14,39,499,THINK10,10,https://www.propfirmdex.com/firms/thinkcapital/
+fintokei,Fintokei,CFD,9.24,STATIC,5,10,95,14,99,499,FIN10,10,https://www.propfirmdex.com/firms/fintokei/
+oanda-prop-trader,OANDA Prop Trader,CFD,9.27,STATIC,5,10,90,14,35,499,OANDA15,15,https://www.propfirmdex.com/firms/oanda-prop-trader/
+hantec-trader,Hantec Trader,CFD,9.19,STATIC,5,10,90,14,39,499,HANTEC10,10,https://www.propfirmdex.com/firms/hantec-trader/
+axi-select,Axi Select,CFD,9.18,STATIC,5,10,90,30,0,0,FREEPRO,0,https://www.propfirmdex.com/firms/axi-select/
+topstep,Topstep,FUTURES,9.34,TRAILING_EOD,2,4,90,5,49,99,TOPSTEP,10,https://www.propfirmdex.com/firms/topstep/
+apex-trader-funding,Apex Trader Funding,FUTURES,9.04,TRAILING_INTRADAY,3,6,100,8,34,49,APEX70,70,https://www.propfirmdex.com/firms/apex-trader-funding/
+my-funded-futures,My Funded Futures,FUTURES,9.25,TRAILING_EOD,2.5,4.5,90,5,77,197,MFFU5,5,https://www.propfirmdex.com/firms/my-funded-futures/
+take-profit-trader,Take Profit Trader,FUTURES,9.29,TRAILING_EOD,3,6,80,1,90,198,TPT40,40,https://www.propfirmdex.com/firms/take-profit-trader/
+tradeify,Tradeify,FUTURES,9.31,TRAILING_EOD,2.5,4.5,90,5,99,149,TRADE15,15,https://www.propfirmdex.com/firms/tradeify/
+bulenox,Bulenox,FUTURES,9.3,TRAILING_EOD,2.5,5,90,10,45,65,BULENOX75,75,https://www.propfirmdex.com/firms/bulenox/
+earn2trade,Earn2Trade,FUTURES,9.21,TRAILING_EOD,2.2,5,80,7,90,210,E2T20,20,https://www.propfirmdex.com/firms/earn2trade/
+alpha-futures,Alpha Futures,FUTURES,9.29,TRAILING_EOD,2,4,90,5,79,159,ALPHAF10,10,https://www.propfirmdex.com/firms/alpha-futures/
+blue-guardian,Blue Guardian,CFD,9.11,STATIC,4,8,90,14,29,449,BLUEGU10,10,https://www.propfirmdex.com/firms/blue-guardian/
+lux-trading-firm,Lux Trading Firm,CFD,8.65,TRAILING_EOD,4,6,75,30,39,474,LUXTRA10,10,https://www.propfirmdex.com/firms/lux-trading-firm/
+finotive-funding,Finotive Funding,CFD,9.07,STATIC,5,10,95,7,49,499,FINOTI10,10,https://www.propfirmdex.com/firms/finotive-funding/
+audacity-capital,Audacity Capital,CFD,8.94,STATIC,5,10,85,14,59,524,AUDACI10,10,https://www.propfirmdex.com/firms/audacity-capital/
+rebelsfunding,RebelsFunding,CFD,8.91,STATIC,5,10,90,14,69,549,REBELS10,10,https://www.propfirmdex.com/firms/rebelsfunding/
+for-traders,For Traders,CFD,8.94,STATIC,4,10,90,14,79,449,FORTRA10,10,https://www.propfirmdex.com/firms/for-traders/
+breakout-prop,Breakout Prop,HYBRID,9.25,STATIC,4,8,90,1,29,474,BREAKO10,10,https://www.propfirmdex.com/firms/breakout-prop/
+dna-funded,DNA Funded,CFD,9.22,STATIC,5,10,90,14,39,499,DNAFUN10,10,https://www.propfirmdex.com/firms/dna-funded/
+darwinex-zero,Darwinex Zero,CFD,8.99,STATIC,5,10,15,30,49,524,DARWIN10,10,https://www.propfirmdex.com/firms/darwinex-zero/
+funderpro,FunderPro,CFD,9.17,STATIC,5,10,90,1,59,549,FUNDER10,10,https://www.propfirmdex.com/firms/funderpro/
+crypto-fund-trader,Crypto Fund Trader,HYBRID,8.9,STATIC,5,10,90,14,69,449,CRYPTO10,10,https://www.propfirmdex.com/firms/crypto-fund-trader/
+pipfarm,PipFarm,CFD,8.88,STATIC,3,9,95,14,79,474,PIPFAR10,10,https://www.propfirmdex.com/firms/pipfarm/
+funding-traders,Funding Traders,CFD,9.2,STATIC,5,10,90,7,29,499,FUNDIN10,10,https://www.propfirmdex.com/firms/funding-traders/
+ment-funding,Ment Funding,CFD,8.62,TRAILING_EOD,4,6,90,30,39,524,MENTFU10,10,https://www.propfirmdex.com/firms/ment-funding/
